@@ -1,0 +1,14 @@
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\bin\Debug\TriangularForm.exe.config
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\bin\Debug\TriangularForm.exe
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\bin\Debug\TriangularForm.pdb
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.csproj.AssemblyReference.cache
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.Form1.resources
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.Properties.Resources.resources
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.csproj.GenerateResource.cache
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.csproj.CoreCompileInputs.cache
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.exe
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.pdb
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.exe.config
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.nForm.resources
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\TriangularForm.MDIParentForm.resources
+C:\Users\MSI\OneDrive\Desktop\Задания для Forms\TriangularForm\obj\Debug\WindowsFormsApp1.Form1.resources
